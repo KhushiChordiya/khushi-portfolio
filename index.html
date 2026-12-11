@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="Khushi Chordiya — computer science student and web developer in Nagpur. Explore GenUI, visible-light communication, experience, and more." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/fonts/early-sans-variable.woff2" as="font" type="font/woff2" crossorigin />
+  <title>Khushi Chordiya — Web Developer</title>
+</head>
+<body>
+<canvas id="liquid" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="scroll-progress" aria-hidden="true"></div>
+<header class="header">
+  <a class="wordmark" href="#home" aria-label="Khushi Chordiya, back to top">kc<span>®</span></a>
+  <nav aria-label="Main navigation">
+    <a class="roll" href="#work"><span>work <sup>(02)</sup></span></a>
+    <a class="roll" href="#about"><span>about</span></a>
+    <a class="roll" href="#journey"><span>journey</span></a>
+    <a class="roll" href="#contact"><span>let’s talk ↗</span></a>
+  </nav>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav">menu <span>+</span></button>
+</header>
+<nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" inert>
+  <a href="#work">work <sup>(02)</sup></a><a href="#about">about</a><a href="#journey">journey</a><a href="#contact">let’s talk ↗</a>
+</nav>
+<main id="main">
+  <section class="hero" id="home" aria-labelledby="hero-name">
+    <div class="hero-meta mono"><span>PERSONAL PORTFOLIO / 2026</span><span>DEVELOPER. THINKER. MAKER.</span></div>
+    <h1 id="hero-name" aria-label="Khushi Chordiya"><span class="name-line"><span>Khushi</span></span><span class="name-line"><span>Chordiya</span></span></h1>
+    <div class="hero-bottom">
+      <p class="hero-description">I turn ideas into websites<br />and thoughtful digital experiences.</p>
+      <div class="hero-location mono"><span><time class="local-time">--:--</time> IST · NAGPUR, INDIA</span><span><i class="status-dot"></i> OPEN TO WEB DEVELOPMENT ROLES</span></div>
+    </div>
+    <div class="hero-foot mono"><a href="#work" class="scroll-link">SCROLL TO EXPLORE <span>↓</span></a><span class="interaction-hint">MOVE TO MAKE WAVES · HOLD TO CHANGE THE MOOD</span><button id="motion-toggle" aria-pressed="false">PAUSE MOTION <span>Ⅱ</span></button></div>
+  </section>
+
+  <section id="work" class="section work" aria-labelledby="work-title">
+    <div class="section-top mono"><span>01 / SELECTED WORK</span><span>IDEAS, EXPLORED THROUGH CODE</span></div>
+    <div class="title-row"><h2 class="swap reveal" id="work-title">A little of<br />what I build.</h2><span class="project-count mono">(02 PROJECTS)</span></div>
+    <div class="projects">
+      <article class="project reveal">
+        <button class="project-visual dashboard-visual" data-project="genui" aria-label="Explore GenUI project">
+          <div class="visual-caption mono"><span>GENUI / ANALYTICS, REIMAGINED</span><span>01 ↗</span></div>
+          <img class="project-art genui-art" src="/projects/genui.svg" alt="GenUI dashboard concept with revenue charts, KPI cards, and a natural-language prompt" width="1920" height="1200" decoding="async" />
+          <span class="preview-note mono">ILLUSTRATIVE INTERFACE · SAMPLE DATA</span><span class="project-open">Explore project ↗</span>
+        </button>
+        <div class="project-info"><div><h3 class="swap">GenUI</h3><p>Natural language in. Interactive dashboards out.</p></div><span class="mono">AI / FULL-STACK WEB APP</span></div>
+        <div class="tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>NVIDIA AI</span><span>Supabase</span></div>
+      </article>
+      <article class="project reveal">
+        <button class="project-visual flc-visual" data-project="flc" aria-label="Explore Fast Light Communication project">
+          <div class="visual-caption mono"><span>FLC / INFORMATION AT THE SPEED OF LIGHT</span><span>02 ↗</span></div>
+          <img class="project-art flc-project-art" src="/projects/flc.svg" alt="Detailed vector illustration of two circuit boards communicating through visible light" width="1920" height="1200" loading="lazy" decoding="async" />
+          <span class="preview-note mono">VISIBLE LIGHT → TEXT + AUDIO</span><span class="project-open">Explore project ↗</span>
+        </button>
+        <div class="project-info"><div><h3 class="swap">Fast Light Communication</h3><p>Connecting two devices through visible light.</p></div><span class="mono">HARDWARE / GROUP PROJECT</span></div>
+        <div class="tags"><span>Arduino Uno</span><span>C++</span><span>Li-Fi</span><span>Sept–Oct 2024</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="section about" aria-labelledby="about-title">
+    <div class="section-top mono"><span>02 / THE PERSON BEHIND THE PIXELS</span><span>A LITTLE CURIOUS. ALWAYS LEARNING.</span></div>
+    <div class="about-grid"><h2 class="swap reveal" id="about-title">Hello,<br />I’m Khushi<span class="small-star">✳</span></h2><div class="about-copy reveal"><p class="large-copy">A computer science student with a love for building things that people can actually use.</p><p>I’m pursuing a B.Tech in Computer Science and Engineering at GH Raisoni College of Engineering & Management, Nagpur. I enjoy turning ideas into responsive, user-friendly web applications, and finding new ways to connect design with code.</p><p>From AI-powered analytics to sending data through light, I like projects that give me something new to figure out. I’m looking to begin my professional journey in web development, and I’m open to relocation.</p><a class="text-link roll" href="./Khushi-Chordiya-Resume.pdf" download><span>Download my résumé <span aria-hidden="true">↘</span></span></a></div></div>
+    <div class="skills-grid reveal"><div><h3 class="mono">THE WEB & BEYOND</h3><p>HTML · CSS · JavaScript<br />Python · SQL</p></div><div><h3 class="mono">COMPUTER SCIENCE</h3><p>Data Structures & Algorithms · DBMS<br />Operating Systems · Computer Networks<br />Data Mining & Data Warehousing</p></div><div><h3 class="mono">ON MY TOOLBELT</h3><p>VS Code · Cursor · Replit · Git/GitHub<br />Power BI · Microsoft Excel</p></div><div><h3 class="mono">IN CONVERSATION</h3><p>English · Hindi<br />Marathi · German</p></div></div>
+  </section>
+
+  <section id="journey" class="section journey" aria-labelledby="journey-title">
+    <div class="section-top mono"><span>03 / LEARNING BY DOING</span><span>CLASSROOMS, CODE & COMMUNITY</span></div>
+    <h2 id="journey-title" class="swap reveal">Along the way.</h2>
+    <div class="journey-grid">
+      <div class="journey-label"><span class="mono">01 — EXPERIENCE</span><p>Getting my<br />hands into it.</p></div>
+      <div class="entries"><article class="entry reveal"><div><h3>InternPe</h3><span class="mono">MAR–APR 2026 · REMOTE</span></div><h4>Web Development Intern</h4><p>Completed a remote internship, gaining hands-on experience designing and developing responsive web applications.</p></article><article class="entry reveal"><div><h3>Heeds Foundation</h3><span class="mono">APRIL 2026</span></div><h4>Social Internship</h4><p>An opportunity to learn beyond the classroom and take part in community-focused work.</p></article></div>
+      <div class="journey-label"><span class="mono">02 — EDUCATION</span><p>A foundation<br />to build on.</p></div>
+      <div class="entries"><article class="entry reveal"><div><h3>B.Tech, Computer Science & Engineering</h3><span class="mono">2026</span></div><p>GH Raisoni College of Engineering & Management, Nagpur · RTMNU</p><span class="score">9.56 <small>CGPA / THROUGH SEMESTER 6</small></span></article><article class="entry reveal"><div><h3>Higher Secondary Certificate</h3><span class="mono">2023</span></div><p>Adv. Shankar rao Rathod School · Maharashtra State Board</p><span class="score">81.67<small>%</small></span></article><article class="entry reveal"><div><h3>Secondary School Certificate</h3><span class="mono">2021</span></div><p>Little Birds School, Darwha · Maharashtra State Board</p><span class="score">96.20<small>%</small></span></article></div>
+    </div>
+  </section>
+
+  <section class="section community" aria-labelledby="community-title">
+    <div class="section-top mono"><span>04 / BEYOND THE SCREEN</span><span>SHOWING UP. BRINGING PEOPLE TOGETHER.</span></div>
+    <div class="title-row"><h2 id="community-title" class="swap reveal">More than code.</h2><p>There’s a lot to learn<br />from a room full of people.</p></div>
+    <div class="community-list"><article class="community-row reveal"><span class="mono">2025</span><h3>TEDxGHRCEMN</h3><p>Co-organizer</p><span class="mono">120+ ATTENDEES ↗</span></article><article class="community-row reveal"><span class="mono">2025</span><h3>Cortex Forum <small>(CSE)</small></h3><p>Joint Secretary</p><span class="mono">STUDENT LEADERSHIP ↗</span></article><article class="community-row reveal"><span class="mono">2025</span><h3>Kaun Banega Tech Master</h3><p>Organizer</p><span class="mono">50+ PARTICIPANTS ↗</span></article><article class="community-row reveal"><span class="mono">2026</span><h3>Brand Forge, TechKrunch</h3><p>Organizer</p><span class="mono">60+ PARTICIPANTS ↗</span></article></div>
+    <div class="achievements reveal"><h3 class="mono">A FEW PROUD MOMENTS</h3><div><p><span>1st Prize, Digital Art Illustration</span><span class="mono">2026</span></p><p><span>Runner-up, Digital Art Illustration</span><span class="mono">2025</span></p><p><span>AWS Essentials · Udemy</span><span class="mono">2025</span></p></div></div>
+  </section>
+
+  <section id="contact" class="section contact" aria-labelledby="contact-title"><div class="section-top mono"><span>05 / NEXT CHAPTER</span><span><i class="status-dot"></i> OPEN TO OPPORTUNITIES</span></div><h2 id="contact-title" class="swap reveal">Let’s make<br />something <em>click.</em></h2><div class="contact-bottom"><div><p>Have a role, a project, or a good idea?<br />I’d love to hear about it.</p><a class="email-link" href="mailto:khushichordiya30@gmail.com">khushichordiya30@gmail.com <span>↗</span></a><button class="copy-email mono" id="copy-email">COPY EMAIL <span>⧉</span></button><span class="copy-status mono" role="status"></span></div><div class="contact-links"><a class="roll" href="https://github.com/khushichordiya" target="_blank" rel="noopener noreferrer"><span>GitHub ↗</span></a><a class="roll" href="https://linkedin.com/in/khushi-chordiya-2a608a311" target="_blank" rel="noopener noreferrer"><span>LinkedIn ↗</span></a><a href="tel:+918149489394">+91 8149489394 ↗</a><a class="roll" href="./Khushi-Chordiya-Resume.pdf" download><span>Résumé ↘</span></a></div></div><footer class="mono"><span>© <span id="year">2026</span> KHUSHI CHORDIYA</span><span>NAGPUR, INDIA · <time class="local-time">--:--</time> IST</span><a href="#home">BACK TO TOP ↑</a></footer></section>
+</main>
+<dialog id="project-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="Close project details">CLOSE <span>×</span></button><div id="dialog-content"></div></dialog>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
